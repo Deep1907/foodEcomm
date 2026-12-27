@@ -4,7 +4,7 @@ import AdminLogin from "./pages/AdminLogin.jsx"
 import {BrowserRouter,Routes,Route} from "react-router-dom"
 
 
-export const backendURL = "http://localhost:5000"
+export const backendURL = "https://foodecomm.onrender.com"
 
 function App() {
   return (

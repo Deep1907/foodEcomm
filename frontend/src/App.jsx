@@ -8,7 +8,7 @@ import VerifyOtp from "./pages/VerifyOtp.jsx"
 import ProtectedRoute from "./components/ProtectedRoute.jsx"
 import Navbar from "./components/Navbar.jsx"
 
-export const backendURL = "http://localhost:5000"
+export const backendURL = "https://foodecomm.onrender.com"
 import { Provider } from "react-redux"
 import { store } from "./store/store.jsx"
 import Cart from "./pages/Cart.jsx"
